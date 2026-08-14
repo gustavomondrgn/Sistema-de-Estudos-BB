@@ -10,7 +10,9 @@ Construído sobre a metodologia do vídeo [Como EU Estudaria do ZERO para o Conc
 
 Duplo clique em **`atualizar.cmd`**. Ele recalcula tudo e abre o painel.
 
-Depois, leia [`COMO-USAR.md`](COMO-USAR.md) — é o protocolo de operação.
+Voltando depois de um tempo? Leia [`ESTADO-ATUAL.md`](ESTADO-ATUAL.md) — onde o projeto parou, o que está pendente e qual decisão está em aberto.
+
+Depois, [`COMO-USAR.md`](COMO-USAR.md) — o protocolo de operação.
 
 Não precisa instalar nada: o painel é HTML puro, abre por duplo clique, funciona offline e não depende de internet. O único requisito é Node.js (que você já tem, via fnm — o `atualizar.cmd` acha sozinho).
 

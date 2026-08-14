@@ -1,0 +1,25 @@
+{
+  "_doc": "Modelo da estrutura gerada por scripts/importar-prova.mjs. Arquivos começando com _ são ignorados pelo build. Normalmente você não escreve isto à mão — use o importador a partir de entrada/*.txt.",
+
+  "id": "exemplo-simulado-01",
+  "nome": "Simulado 01",
+  "tipo": "simulado",
+  "_tipo": "prova_oficial | simulado",
+  "banca": "CESGRANRIO",
+  "ano": 2023,
+  "cargo": "agente_comercial",
+  "data_resolucao": "2026-08-14",
+  "tempo_minutos": 300,
+  "anulada_conta_como_acerto": true,
+  "obs": "",
+
+  "pesos": {
+    "_doc": "Opcional. Sobrescreve o valor por questão de config.json — use quando o simulado tiver estrutura de pontuação diferente da prova oficial."
+  },
+
+  "questoes": [
+    { "n": 1, "disciplina": "portugues", "topico": "pt-01", "gabarito": "C", "resposta": "C" },
+    { "n": 2, "disciplina": "portugues", "topico": "pt-10", "gabarito": "E", "resposta": "A" },
+    { "n": 3, "disciplina": "ingles", "topico": null, "gabarito": "B", "resposta": null }
+  ]
+}

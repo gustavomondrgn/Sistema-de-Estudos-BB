@@ -1,0 +1,212 @@
+{
+  "_doc": "Edital verticalizado - Agente Comercial (base BB 2023 / CESGRANRIO). Cada tópico é uma unidade de rastreamento. Ao concluir um tópico, mude 'status' para 'concluido' e preencha 'concluido_em' com a data (AAAA-MM-DD) — o motor de revisões gera automaticamente a fila D+1, D+7, D+30 e D+90.",
+  "_status_possiveis": ["nao_iniciado", "estudando", "concluido"],
+  "_incidencia": "Minha estimativa de frequência de cobrança em provas da banca. Serve para priorizar dentro da disciplina, não substitui o peso oficial.",
+  "_revisoes": "Lista de datas (AAAA-MM-DD) em que o tópico foi efetivamente revisado. Quanto mais revisões, maior a estabilidade da memória e mais espaçada fica a próxima.",
+
+  "disciplinas": {
+    "portugues": {
+      "topicos": [
+        { "id": "pt-01", "nome": "Compreensão e interpretação de textos", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-02", "nome": "Tipologia e gêneros textuais", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-03", "nome": "Coesão e coerência textual", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-04", "nome": "Ortografia oficial", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-05", "nome": "Acentuação gráfica", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-06", "nome": "Classes de palavras e morfologia", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-07", "nome": "Sintaxe da oração e do período", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-08", "nome": "Concordância nominal e verbal", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-09", "nome": "Regência nominal e verbal", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-10", "nome": "Crase", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-11", "nome": "Pontuação", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-12", "nome": "Colocação pronominal", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-13", "nome": "Semântica: sinonímia, antonímia, polissemia, ambiguidade", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-14", "nome": "Reescrita de frases e substituição de palavras", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "CESGRANRIO adora esse formato de questão" },
+        { "id": "pt-15", "nome": "Variação linguística e norma-padrão", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-16", "nome": "Funções da linguagem", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "pt-17", "nome": "Redação oficial e correspondência empresarial", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" }
+      ]
+    },
+
+    "ingles": {
+      "topicos": [
+        { "id": "en-01", "nome": "Reading comprehension (compreensão de textos)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Núcleo da prova — quase tudo cai amarrado a um texto" },
+        { "id": "en-02", "nome": "Vocabulário em contexto: sinônimos e antônimos", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-03", "nome": "Cognatos e falsos cognatos", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-04", "nome": "Tempos e formas verbais", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-05", "nome": "Modal verbs", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-06", "nome": "Linking words: preposições e conjunções", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-07", "nome": "Pronomes e referenciação (reference words)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-08", "nome": "Voz passiva", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-09", "nome": "Estruturas condicionais", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "en-10", "nome": "Vocabulário bancário e financeiro em inglês", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Os textos da prova são quase sempre do domínio financeiro" }
+      ]
+    },
+
+    "matematica": {
+      "topicos": [
+        { "id": "mt-01", "nome": "Razão, proporção e regra de três", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-02", "nome": "Porcentagem", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Base para Matemática Financeira inteira" },
+        { "id": "mt-03", "nome": "Grandezas direta e inversamente proporcionais; divisão proporcional", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-04", "nome": "Conjuntos numéricos e operações", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-05", "nome": "Equações e inequações de 1º e 2º grau", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-06", "nome": "Sistemas de equações", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-07", "nome": "Funções: afim, quadrática, exponencial e logarítmica", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-08", "nome": "Progressões aritmética e geométrica", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "PG conecta direto com juros compostos" },
+        { "id": "mt-09", "nome": "Análise combinatória", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-10", "nome": "Probabilidade", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-11", "nome": "Estatística descritiva: média, moda, mediana, dispersão", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-12", "nome": "Raciocínio lógico e lógica proposicional", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mt-13", "nome": "Geometria e medidas — noções", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" }
+      ]
+    },
+
+    "atualidades": {
+      "topicos": [
+        { "id": "at-01", "nome": "Panorama atual do Sistema Financeiro Nacional", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-02", "nome": "Pix: funcionamento, modalidades e evoluções", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Pix Automático, Pix Parcelado, Pix por aproximação, MED" },
+        { "id": "at-03", "nome": "Open Finance / Open Banking", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-04", "nome": "Drex e moeda digital do Banco Central", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-05", "nome": "Fintechs, bancos digitais e desintermediação financeira", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-06", "nome": "Banking as a Service, marketplace e banco-plataforma", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-07", "nome": "Meios de pagamento, cartões e arranjos de pagamento", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-08", "nome": "Blockchain, criptoativos e regulação (Lei 14.478/22)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-09", "nome": "ESG e finanças sustentáveis", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Tema recorrente e alinhado ao discurso institucional do BB" },
+        { "id": "at-10", "nome": "Agenda BC# e regulação recente do Banco Central", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-11", "nome": "Inteligência artificial e transformação digital no setor bancário", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-12", "nome": "Cibersegurança e proteção de dados no setor financeiro", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-13", "nome": "Educação financeira, inclusão e bancarização", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "at-14", "nome": "Cenário macroeconômico: Selic, inflação, câmbio e política econômica", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Manter atualizado até a véspera da prova" },
+        { "id": "at-15", "nome": "Banco do Brasil: estratégia, resultados e posicionamento institucional", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Também vale para a redação e a entrevista" }
+      ]
+    },
+
+    "matfin": {
+      "topicos": [
+        { "id": "mf-01", "nome": "Juros simples", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-02", "nome": "Juros compostos", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-03", "nome": "Taxas: nominal, efetiva, equivalente, proporcional", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-04", "nome": "Taxa real x taxa aparente e inflação", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Fórmula de Fisher" },
+        { "id": "mf-05", "nome": "Desconto simples: racional e comercial", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-06", "nome": "Desconto composto", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-07", "nome": "Equivalência de capitais e fluxo de caixa", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-08", "nome": "Séries uniformes de pagamento (rendas e anuidades)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-09", "nome": "Sistema de Amortização Constante (SAC)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-10", "nome": "Sistema Francês / Tabela Price", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-11", "nome": "Sistema de Amortização Misto (SAM) e americano", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-12", "nome": "VPL e TIR — análise de investimentos", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "mf-13", "nome": "Capitalização contínua e casos especiais", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" }
+      ]
+    },
+
+    "bancarios": {
+      "topicos": [
+        { "id": "cb-01", "nome": "Estrutura do Sistema Financeiro Nacional", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-02", "nome": "Órgãos normativos: CMN, CNSP, CNPC", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "CMN tem 3 membros — clássico de flashcard" },
+        { "id": "cb-03", "nome": "Supervisores: BACEN, CVM, SUSEP, PREVIC", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-04", "nome": "Operadores do SFN: bancos, cooperativas, corretoras, distribuidoras", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-05", "nome": "Bancos múltiplos, comerciais, de investimento e de desenvolvimento", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-06", "nome": "Cooperativas de crédito", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-07", "nome": "Política monetária: instrumentos, COPOM e taxa Selic", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-08", "nome": "Política fiscal e política cambial", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-09", "nome": "Mercado de câmbio e operações cambiais", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-10", "nome": "Mercado de capitais: ações, debêntures, underwriting", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-11", "nome": "Contas: corrente, poupança, salário e digital", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-12", "nome": "Produtos de captação: CDB, RDB, LCI, LCA, LF, LC", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-13", "nome": "Operações de crédito: CDC, cheque especial, consignado, capital de giro", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-14", "nome": "Crédito rural", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Peso institucional grande no BB especificamente" },
+        { "id": "cb-15", "nome": "Crédito imobiliário e SFH", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-16", "nome": "Cartões de crédito e débito", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-17", "nome": "Títulos de capitalização", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-18", "nome": "Previdência complementar: PGBL e VGBL", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Diferença de tributação é questão certa" },
+        { "id": "cb-19", "nome": "Seguros e produtos securitários", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-20", "nome": "Consórcios", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-21", "nome": "Fundos de investimento: tipos, taxas e tributação", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-22", "nome": "Garantias: aval, fiança, penhor, hipoteca, alienação fiduciária", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-23", "nome": "Cobrança, arrecadação e serviços de pagamento", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-24", "nome": "Sistema de Pagamentos Brasileiro (SPB), TED, DOC e Pix", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-25", "nome": "Fundo Garantidor de Créditos (FGC)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-26", "nome": "Autorregulação bancária e FEBRABAN", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-27", "nome": "Basileia e gerenciamento de riscos", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-28", "nome": "Prevenção à lavagem de dinheiro (Lei 9.613/98) e COAF", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Candidato a migrar para Compliance e Ética no edital 2026" },
+        { "id": "cb-29", "nome": "Lei Anticorrupção (Lei 12.846/13)", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Candidato a migrar para Compliance e Ética" },
+        { "id": "cb-30", "nome": "Sigilo bancário (LC 105/01)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Candidato a migrar para Compliance e Ética" },
+        { "id": "cb-31", "nome": "LGPD (Lei 13.709/18)", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Candidato a migrar para Compliance e Ética" },
+        { "id": "cb-32", "nome": "Código de Defesa do Consumidor aplicado a bancos", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-33", "nome": "Ética e conduta no setor bancário", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Candidato a migrar para Compliance e Ética" },
+        { "id": "cb-34", "nome": "Segurança bancária e prevenção a fraudes", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cb-35", "nome": "Relacionamento com clientes (Res. CMN 4.539) e ouvidoria", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" }
+      ]
+    },
+
+    "informatica": {
+      "topicos": [
+        { "id": "in-01", "nome": "Conceitos de hardware e software", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-02", "nome": "Windows 10 e 11: operação e configuração", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-03", "nome": "Linux — noções básicas e comandos", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-04", "nome": "MS Word e LibreOffice Writer", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-05", "nome": "MS Excel e LibreOffice Calc: fórmulas e funções", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Maior densidade de questões da disciplina — tratar como bloco próprio" },
+        { "id": "in-06", "nome": "PowerPoint e Impress", "incidencia": "baixa", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-07", "nome": "Correio eletrônico, agenda e ferramentas colaborativas", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-08", "nome": "Navegadores e uso da internet", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-09", "nome": "Redes de computadores: conceitos, topologias e equipamentos", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-10", "nome": "Protocolos e modelo TCP/IP", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-11", "nome": "Internet, intranet e extranet", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-12", "nome": "Computação em nuvem: modelos e serviços", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "IaaS/PaaS/SaaS é questão recorrente" },
+        { "id": "in-13", "nome": "Armazenamento, backup e recuperação", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-14", "nome": "Segurança da informação: princípios (CID) e políticas", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-15", "nome": "Malwares, phishing e engenharia social", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-16", "nome": "Criptografia, certificado e assinatura digital", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-17", "nome": "Firewall, antivírus, VPN e controles de acesso", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-18", "nome": "Autenticação, MFA e gestão de identidade", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-19", "nome": "Bancos de dados — noções e SQL básico", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-20", "nome": "Big Data, Business Intelligence e analytics", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-21", "nome": "Inteligência artificial e machine learning — noções", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-22", "nome": "Blockchain — noções", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "in-23", "nome": "Dispositivos móveis e aplicativos bancários", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" }
+      ]
+    },
+
+    "vendas": {
+      "topicos": [
+        { "id": "vn-01", "nome": "Noções de administração de vendas", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-02", "nome": "Planejamento, previsão e metas de vendas", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-03", "nome": "Etapas do processo de vendas: da prospecção ao pós-venda", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-04", "nome": "Técnicas de venda de produtos e serviços financeiros", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-05", "nome": "Venda consultiva, cross-selling e up-selling", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-06", "nome": "Marketing de relacionamento", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-07", "nome": "CRM: gestão do relacionamento com o cliente", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-08", "nome": "Fidelização e retenção de clientes", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-09", "nome": "Satisfação, valor percebido e NPS", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-10", "nome": "Segmentação de mercado e de clientes", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-11", "nome": "Comportamento do consumidor e processo de decisão de compra", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-12", "nome": "Marketing de serviços: características e implicações", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "Intangibilidade, inseparabilidade, variabilidade, perecibilidade" },
+        { "id": "vn-13", "nome": "Composto de marketing (4 Ps) e mix de serviços", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-14", "nome": "Propaganda, promoção e comunicação integrada", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-15", "nome": "Qualidade no atendimento ao cliente", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-16", "nome": "Atendimento presencial, digital e omnichannel", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-17", "nome": "Negociação: conceitos, planejamento e etapas", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-18", "nome": "Técnicas e táticas de negociação; BATNA/MASA e ZOPA", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-19", "nome": "Negociação distributiva x integrativa", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-20", "nome": "Contorno de objeções e resolução de conflitos", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-21", "nome": "Comunicação, escuta ativa e rapport", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-22", "nome": "Ética nas vendas e na negociação", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-23", "nome": "Código de Defesa do Consumidor aplicado ao atendimento", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "vn-24", "nome": "Indicadores e métricas de vendas", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" }
+      ]
+    },
+
+    "compliance": {
+      "_doc": "Disciplina PREVISTA para o edital 2026, ainda não confirmada. Peso 0 no cálculo até o edital sair. Boa parte do conteúdo já está coberta em Conhecimentos Bancários (cb-28 a cb-33).",
+      "topicos": [
+        { "id": "cp-01", "nome": "Conceito, pilares e estrutura de compliance", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cp-02", "nome": "Programa de integridade", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cp-03", "nome": "Ética e conduta profissional", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cp-04", "nome": "Código de Ética e Normas de Conduta do Banco do Brasil", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cp-05", "nome": "Conflito de interesses", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cp-06", "nome": "Controles internos e gestão de riscos", "incidencia": "alta", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cp-07", "nome": "Governança corporativa", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" },
+        { "id": "cp-08", "nome": "Canal de denúncias e proteção ao denunciante", "incidencia": "media", "status": "nao_iniciado", "concluido_em": null, "revisoes": [], "obs": "" }
+      ]
+    }
+  }
+}

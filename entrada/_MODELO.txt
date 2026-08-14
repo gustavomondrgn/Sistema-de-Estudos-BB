@@ -1,0 +1,43 @@
+# =============================================================================
+# MODELO DE IMPORTAÇÃO DE PROVA / SIMULADO
+#
+# Copie este arquivo, renomeie (ex: bb-2023.txt), preencha e rode:
+#     node scripts/importar-prova.mjs
+#
+# Linhas começando com # são ignoradas.
+# =============================================================================
+
+id: bb-2023-agente-comercial-prova-a
+nome: BB 2023 — Agente Comercial (Prova A)
+tipo: prova_oficial
+banca: CESGRANRIO
+ano: 2023
+cargo: agente_comercial
+data: 2026-08-14
+tempo: 300
+obs: primeira resolução, sem consulta
+
+# Quais questões pertencem a qual disciplina.
+# Estrutura oficial do BB 2023 — Agente Comercial (70 questões / 100 pontos):
+faixas: portugues 1-10; ingles 11-15; matematica 16-20; atualidades 21-25; matfin 26-30; bancarios 31-40; informatica 41-55; vendas 56-70
+
+# --- FORMA RÁPIDA: duas strings contínuas -----------------------------------
+# A posição na string é o número da questão. Espaços são ignorados.
+# Use "-" para questão deixada em branco e "X" no gabarito para questão anulada.
+#
+# gabarito:  CEBAD CBEAA DBCEA EABCD ...
+# respostas: CEBAA CBEAD DBCEA EABC- ...
+
+# --- Tópicos (opcional, mas é o que torna a análise de erro acionável) ------
+# Aponte o tópico do edital.json para as questões que quiser detalhar.
+# topicos: 2=pt-10; 31-33=cb-01; 41-45=in-05
+
+---
+
+# --- FORMA DETALHADA: uma linha por questão ---------------------------------
+# <nº> <gabarito> <resposta> [tópico]
+#
+# 1 C C
+# 2 E A pt-10
+# 3 B -
+# 4 X D

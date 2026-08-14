@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema BB — Painel de Aprovação</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <nav class="side">
+    <div class="brand">
+      <h1>Sistema BB</h1>
+      <p id="brand-sub">Agente Comercial</p>
+    </div>
+
+    <button class="nav-item" data-pg="geral" aria-current="page">Visão geral</button>
+    <button class="nav-item" data-pg="desempenho">Desempenho</button>
+    <button class="nav-item" data-pg="prioridades">Prioridades</button>
+    <button class="nav-item" data-pg="cronograma">Cronograma</button>
+    <button class="nav-item" data-pg="edital">Edital</button>
+    <button class="nav-item" data-pg="revisoes">Revisões <span class="nav-badge" id="badge-rev" hidden></span></button>
+    <button class="nav-item" data-pg="provas">Provas e simulados</button>
+    <button class="nav-item" data-pg="redacao">Redação</button>
+    <button class="nav-item" data-pg="anki">Anki</button>
+
+    <div class="side-foot">
+      <button id="tema" type="button">Alternar tema</button>
+      <button id="demo" type="button" hidden>Ver com dados de exemplo</button>
+      <div id="rodape-info"></div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="page on" id="pg-geral"></div>
+    <div class="page" id="pg-desempenho"></div>
+    <div class="page" id="pg-prioridades"></div>
+    <div class="page" id="pg-cronograma"></div>
+    <div class="page" id="pg-edital"></div>
+    <div class="page" id="pg-revisoes"></div>
+    <div class="page" id="pg-provas"></div>
+    <div class="page" id="pg-redacao"></div>
+    <div class="page" id="pg-anki"></div>
+  </main>
+</div>
+
+<div id="tip" role="tooltip"></div>
+
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

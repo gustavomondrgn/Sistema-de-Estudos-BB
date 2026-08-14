@@ -1,0 +1,108 @@
+{
+  "_doc": "Configuração central do sistema. Editar aqui muda o cálculo do dashboard inteiro.",
+
+  "candidato": {
+    "nome": "Gustavo",
+    "cargo": "agente_comercial",
+    "microrregiao": null,
+    "uf": null
+  },
+
+  "concurso": {
+    "orgao": "Banco do Brasil",
+    "banca_esperada": "CESGRANRIO",
+    "edital_referencia": "BB 2023 (Escriturário - Agente Comercial)",
+    "data_prova_estimada": null,
+    "_nota_data": "Preencher assim que o edital 2026 sair (formato AAAA-MM-DD). Enquanto for null, o dashboard usa 'data_prova_alvo' abaixo como horizonte de planejamento.",
+    "data_prova_alvo": "2026-11-22",
+    "_nota_alvo": "Data-alvo de trabalho: assumida ~6 meses após a publicação esperada do edital. Ajustar quando houver data oficial."
+  },
+
+  "metas": {
+    "nota_alvo": 82,
+    "_nota_alvo_doc": "Nota de corte de referência. BB 2023 variou de ~52 (regiões de baixa concorrência) a 85 pontos (MR 59 - RJ). 82 é uma meta agressiva que cobre a maioria das capitais.",
+    "nota_minima_seguranca": 75,
+    "aproveitamento_alvo_questoes": 85,
+    "_aproveitamento_doc": "Meta de % de acerto EM TODAS as disciplinas. A metodologia é explícita: 85% parelho em tudo vale mais que 95% numa e 80% no resto.",
+    "horas_estudo_semana": 28,
+    "dias_estudo_semana": 7,
+    "questoes_meta_semana": 350,
+    "redacoes_meta_mes": 4,
+    "anki_meta_dia": 120
+  },
+
+  "cortes_eliminatorios": {
+    "_doc": "Critérios do edital BB 2023. Reprovar em QUALQUER um destes elimina, não importa a nota final.",
+    "minimo_total_pct": 50,
+    "minimo_basicos_pct": 50,
+    "minimo_especificos_pct": 50,
+    "zero_em_disciplina_elimina": true,
+    "redacao_nota_minima": 70,
+    "redacao_total": 100,
+    "redacao_classificatoria": false
+  },
+
+  "prova": {
+    "_doc": "Estrutura da prova objetiva - Agente Comercial, base edital BB 2023 (CESGRANRIO). 70 questões / 100 pontos.",
+    "total_questoes": 70,
+    "total_pontos": 100,
+    "disciplinas": [
+      { "id": "portugues",   "nome": "Língua Portuguesa",                  "curto": "Português",    "bloco": "basicos",     "questoes": 10, "valor_questao": 1.5, "pontos": 15.0, "cor": "#2a78d6", "cor_dark": "#3987e5" },
+      { "id": "ingles",      "nome": "Língua Inglesa",                     "curto": "Inglês",       "bloco": "basicos",     "questoes": 5,  "valor_questao": 1.0, "pontos": 5.0,  "cor": "#eb6834", "cor_dark": "#d95926" },
+      { "id": "matematica",  "nome": "Matemática",                         "curto": "Matemática",   "bloco": "basicos",     "questoes": 5,  "valor_questao": 1.5, "pontos": 7.5,  "cor": "#1baf7a", "cor_dark": "#199e70" },
+      { "id": "atualidades", "nome": "Atualidades do Mercado Financeiro",  "curto": "Atualidades",  "bloco": "basicos",     "questoes": 5,  "valor_questao": 1.0, "pontos": 5.0,  "cor": "#eda100", "cor_dark": "#c98500" },
+      { "id": "matfin",      "nome": "Matemática Financeira",              "curto": "Mat. Financ.", "bloco": "especificos", "questoes": 5,  "valor_questao": 1.5, "pontos": 7.5,  "cor": "#e87ba4", "cor_dark": "#d55181" },
+      { "id": "bancarios",   "nome": "Conhecimentos Bancários",            "curto": "Bancários",    "bloco": "especificos", "questoes": 10, "valor_questao": 1.5, "pontos": 15.0, "cor": "#008300", "cor_dark": "#008300" },
+      { "id": "informatica", "nome": "Conhecimentos de Informática",       "curto": "Informática",  "bloco": "especificos", "questoes": 15, "valor_questao": 1.5, "pontos": 22.5, "cor": "#4a3aa7", "cor_dark": "#9085e9" },
+      { "id": "vendas",      "nome": "Vendas e Negociação",                "curto": "Vendas",       "bloco": "especificos", "questoes": 15, "valor_questao": 1.5, "pontos": 22.5, "cor": "#e34948", "cor_dark": "#e66767" },
+      { "id": "compliance",  "nome": "Compliance e Ética",                 "curto": "Compliance",   "bloco": "especificos", "questoes": 0,  "valor_questao": 1.5, "pontos": 0.0,  "cor": "#898781", "cor_dark": "#898781", "monitorada": true,
+        "_doc": "NÃO existia como disciplina separada em 2023 — o conteúdo (lavagem de dinheiro, anticorrupção, LGPD, sigilo bancário, ética) estava dentro de Conhecimentos Bancários. A tendência apontada é que vire disciplina própria no edital 2026, tirando peso de Informática. Fica rastreada com peso 0 até o edital sair; aí é só preencher questoes/pontos aqui e o dashboard inteiro se reajusta." }
+    ]
+  },
+
+  "redacao": {
+    "tipo": "Dissertativo-argumentativo",
+    "pontos": 100,
+    "nota_minima": 70,
+    "classificatoria": false,
+    "_estrategia": "Eliminatória pura. Tirar 100 ou 71 dá exatamente a mesma classificação. Objetivo: garantir 70+ com folga e NÃO gastar tempo tentando tirar nota alta."
+  },
+
+  "ciclo": {
+    "_doc": "Parâmetros do gerador de cronograma. O motor distribui as horas da semana por disciplina combinando representatividade na prova × dificuldade pessoal.",
+    "piso_horas_semana_por_disciplina": 1,
+    "diarias_obrigatorias": ["bancarios", "vendas", "informatica"],
+    "_diarias_doc": "Disciplinas de estudo diário: Bancários (matéria-mãe da carreira bancária, conteúdo mais extenso) + Vendas e Informática (22,5% cada = 45% da prova somados).",
+    "fator_dificuldade_min": 0.6,
+    "fator_dificuldade_max": 1.4,
+    "bonus": {
+      "_doc": "Multiplicador qualitativo sobre a alocação de horas, além do que o peso na prova justifica. Bancários leva bônus por ser a matéria-mãe da carreira bancária, a mais extensa do edital e a que se reaproveita em qualquer outro concurso da área.",
+      "bancarios": 1.25
+    },
+    "pct_tempo_revisao": 25,
+    "_pct_revisao_doc": "Depois de fechar o edital: ~25% do tempo em revisão pura e ~75% em questões. Referência do vídeo: 15min de revisão para cada 1h de estudo.",
+    "redacoes_por_semana": 1
+  },
+
+  "revisao": {
+    "_doc": "Intervalos de revisão espaçada em dias a partir da conclusão do tópico. Baseado na curva de esquecimento citada no vídeo: -42% em 20min, -67% em 24h, -79% em 31 dias, -90% em 60 dias sem revisar.",
+    "intervalos_dias": [1, 7, 30, 90],
+    "estabilidade_base_dias": 8,
+    "fator_estabilidade": 2.4,
+    "limiar_retencao_critica": 50,
+    "_modelo_doc": "Retenção estimada = 100 · e^(-dias / S), com S = estabilidade_base · fator^(nº de revisões já feitas). É uma heurística de priorização, não uma medição: serve para ordenar a fila de revisão, calibrada para que cada revisão agendada caia com a memória por volta de 55-75% — a faixa em que revisar rende mais."
+  },
+
+  "questoes": {
+    "minimo_amostra_confiavel": 30,
+    "_doc": "Abaixo deste nº de questões numa disciplina, o dashboard marca a taxa como 'amostra fraca'. É só um rótulo de exibição — quem controla a mistura é peso_prior_diagnostico.",
+
+    "peso_prior_diagnostico": 10,
+    "_prior_doc": "Quanto vale o seu palpite do diagnóstico, medido em 'questões equivalentes'. Com 10, uma disciplina com 10 questões registradas fica meio a meio entre medido e estimado; com 30 questões, 75% medido. Quanto MENOR este número, mais rápido o dado real domina. Já foi 30 e era demais: dava a um chute subjetivo o mesmo peso de 30 questões resolvidas, e isso maquiava disciplina zerada.",
+
+    "piso_estimativa": 0.20,
+    "_piso_doc": "Taxa de acerto no chute puro: 1 em 5 alternativas. A estimativa por dificuldade nunca desce abaixo disso, porque nem quem não sabe nada tira menos que o acaso ao marcar tudo. Dificuldade 0 estima 95%, dificuldade 10 estima 20%.",
+
+    "janela_recente_dias": 30
+  }
+}

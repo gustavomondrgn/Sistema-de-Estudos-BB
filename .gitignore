@@ -1,0 +1,71 @@
+# =============================================================================
+# .gitignore — Sistema de Estudos BB
+#
+# ATENÇÃO: este repositório é PÚBLICO. As exclusões abaixo existem por dois
+# motivos diferentes, e só um deles é negociável.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 1. MATERIAL DE TERCEIROS — não negociável
+#
+# Cadernos de prova e gabaritos são material da banca (CESGRANRIO). Republicar
+# num repositório público é redistribuição. Ficam apenas na máquina local.
+# -----------------------------------------------------------------------------
+provas-originais/**/*.pdf
+provas-originais/**/*.PDF
+provas-originais/**/*.jpg
+provas-originais/**/*.jpeg
+provas-originais/**/*.png
+provas-originais/**/*.zip
+provas-originais/**/*.docx
+
+# Transcrição integral do vídeo do prof. Renan Duarte — conteúdo dele, mantido
+# como cópia pessoal de estudo. O que vai ao repositório é a síntese própria
+# em docs/01-metodologia.md, com crédito e link para a fonte.
+docs/00-transcricao-video-renan-duarte.md
+
+# -----------------------------------------------------------------------------
+# 2. DADOS PESSOAIS DE DESEMPENHO — decisão sua
+#
+# Notas, lacunas por disciplina, horas de estudo, diagnóstico. Nada disso é
+# secreto, mas num repositório público fica indexável e forkável, e histórico
+# de git não se apaga com um commit.
+#
+# Para incluir: torne o repositório privado primeiro
+#   gh repo edit gustavomondrgn/Sistema-de-Estudos-BB --visibility private
+# e então comente o bloco abaixo.
+# -----------------------------------------------------------------------------
+dados/questoes.json
+dados/sessoes.json
+dados/redacoes.json
+dados/anki.json
+dados/diagnostico.json
+dados/_computado.json
+dados/provas/*.json
+!dados/provas/_MODELO.json
+entrada/*.txt
+!entrada/_MODELO.txt
+
+# Respostas marcadas e relatórios de desempenho por prova
+provas-originais/**/minhas-respostas/*
+!provas-originais/**/minhas-respostas/.gitkeep
+
+# -----------------------------------------------------------------------------
+# 3. ARTEFATOS GERADOS — sempre reconstruíveis com `atualizar.cmd`
+#
+# db.js e painel.html embutem os dados, então também carregam o desempenho.
+# Quando o repositório virar privado e servir o painel, remova db.js daqui.
+# -----------------------------------------------------------------------------
+dashboard/db.js
+dashboard/painel.html
+
+# -----------------------------------------------------------------------------
+# 4. Ruído de ambiente
+# -----------------------------------------------------------------------------
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
